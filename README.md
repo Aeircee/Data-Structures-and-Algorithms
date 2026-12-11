@@ -98,6 +98,7 @@
 | [2301-match-substring-after-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2301-match-substring-after-replacement) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -111,6 +112,7 @@
 | [0088-merge-sorted-array](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/0088-merge-sorted-array) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3983-subsequence-after-one-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
