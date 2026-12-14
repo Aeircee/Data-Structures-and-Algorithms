@@ -24,6 +24,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2187-minimum-time-to-complete-trips) |
 | [2301-match-substring-after-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2301-match-substring-after-replacement) |
@@ -194,6 +195,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1260-shift-2d-grid) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
 | ------- |
@@ -226,6 +228,7 @@
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/0940-distinct-subsequences-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Geometry
 |  |
