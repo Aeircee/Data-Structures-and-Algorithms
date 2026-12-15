@@ -24,6 +24,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2187-minimum-time-to-complete-trips) |
@@ -195,6 +196,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
@@ -213,11 +215,13 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
 ## Backtracking
 |  |
