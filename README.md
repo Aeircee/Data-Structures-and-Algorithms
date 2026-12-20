@@ -27,6 +27,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2187-minimum-time-to-complete-trips) |
 | [2301-match-substring-after-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2301-match-substring-after-replacement) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -188,10 +189,12 @@
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 ## Matrix
 |  |
 | ------- |
