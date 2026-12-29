@@ -33,6 +33,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3731-find-missing-elements](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -179,6 +180,7 @@
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Number Theory
 |  |
@@ -212,6 +214,7 @@
 | ------- |
 | [1386-cinema-seat-allocation](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/1386-cinema-seat-allocation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -240,6 +243,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2262-total-appeal-of-a-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Geometry
 |  |
 | ------- |
@@ -284,4 +288,12 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/2301-match-substring-after-replacement) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Aeircee/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
